@@ -1,0 +1,2163 @@
+{
+ "schema": "awesome-hub/tool@v3",
+ "domain": "music",
+ "generated": "2026-11-30",
+ "tools": [
+  {
+   "id": "demucs",
+   "name": "Demucs",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/adefossez/demucs"
+   },
+   "summary": {
+    "en": "Hybrid spectrogram/waveform source separation (vocals, drums, bass, other)",
+    "zh-TW": "人聲／鼓／貝斯分軌分離"
+   },
+   "tasks": [
+    "audio.separation"
+   ],
+   "stages": [
+    "sound"
+   ],
+   "interfaces": [
+    "cli",
+    "library"
+   ],
+   "runs_in": [
+    "python"
+   ],
+   "hardware": {
+    "gpu": "optional",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "install": "python3 -m pip install -U demucs",
+   "usage": [
+    {
+     "interface": "cli",
+     "cmd": "demucs MY_TRACK.mp3"
+    }
+   ],
+   "github": {
+    "stars": 3615,
+    "last_push": "2026-10-26",
+    "created_at": "2023-11-16",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Code for the paper Hybrid Spectrogram and Waveform Source Separation"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "author": "maintainer",
+      "date": "2026-11-30"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "notes": {
+    "en": "Officially maintained fork; facebookresearch/demucs is archived (10.4k★)."
+   },
+   "home_domain": "video",
+   "domains": [
+    "video",
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/adefossez/demucs"
+  },
+  {
+   "id": "spleeter",
+   "name": "Spleeter",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/deezer/spleeter",
+    "homepage": "https://research.deezer.com/projects/spleeter.html"
+   },
+   "summary": {
+    "en": "Deezer's source separation library with pretrained 2/4/5-stem models",
+    "zh-TW": "Deezer 的分軌函式庫（2／4／5 軌預訓練模型）"
+   },
+   "tasks": [
+    "audio.separation"
+   ],
+   "stages": [
+    "separate"
+   ],
+   "interfaces": [
+    "cli",
+    "library"
+   ],
+   "runs_in": [
+    "python"
+   ],
+   "hardware": {
+    "gpu": "optional",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "relations": [
+    {
+     "type": "alternative",
+     "target": "demucs"
+    }
+   ],
+   "github": {
+    "stars": 28544,
+    "last_push": "2026-10-28",
+    "created_at": "2019-09-26",
+    "latest_release": "v2.3.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Deezer source separation library including pretrained models."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "author": "maintainer",
+      "date": "2026-11-30"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/deezer/spleeter"
+  },
+  {
+   "id": "ultimate-vocal-remover",
+   "name": "Ultimate Vocal Remover (UVR)",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/Anjok07/ultimatevocalremovergui"
+   },
+   "summary": {
+    "en": "GUI for state-of-the-art vocal/instrument separation models (MDX-Net, Demucs, VR)",
+    "zh-TW": "人聲／樂器分離 GUI（MDX-Net、Demucs 等模型）"
+   },
+   "tasks": [
+    "audio.separation"
+   ],
+   "stages": [
+    "separate"
+   ],
+   "interfaces": [
+    "desktop-app"
+   ],
+   "runs_in": [
+    "native"
+   ],
+   "hardware": {
+    "gpu": "optional",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "relations": [
+    {
+     "type": "hosts",
+     "target": "demucs"
+    }
+   ],
+   "github": {
+    "stars": 27450,
+    "last_push": "2026-10-06",
+    "created_at": "2020-07-20",
+    "latest_release": "v5.6",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": " GUI for a Vocal Remover that uses Deep Neural Networks."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "author": "maintainer",
+      "date": "2026-11-30"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/Anjok07/ultimatevocalremovergui"
+  },
+  {
+   "id": "awesome-python-scientific-audio",
+   "name": "awesome-python-scientific-audio",
+   "kind": "collection",
+   "source": {
+    "repo": "https://github.com/faroit/awesome-python-scientific-audio"
+   },
+   "summary": {
+    "en": " Curated list of python software and packages related to scientific research in audio",
+    "zh-TW": "音訊科學研究相關的 Python 軟體與套件精選"
+   },
+   "tasks": [
+    "meta.collection"
+   ],
+   "interfaces": [
+    "list"
+   ],
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1724,
+    "last_push": "2026-09-11",
+    "created_at": "2016-11-19",
+    "latest_release": null,
+    "archived": false,
+    "language": null,
+    "license_detected": "none",
+    "description": " Curated list of python software and packages related to scientific research in audio"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2020-09-07) — curated Python scientific-audio packages"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/faroit/awesome-python-scientific-audio",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2020-09-07) — curated Python scientific-audio packages"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music",
+    "video",
+    "motion",
+    "voice",
+    "agents",
+    "audio-dev"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/faroit/awesome-python-scientific-audio"
+  },
+  {
+   "id": "matchering",
+   "name": "matchering",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/sergree/matchering",
+    "homepage": "https://pypi.org/project/matchering/"
+   },
+   "summary": {
+    "en": "🎚️ Open Source Audio Matching and Mastering",
+    "zh-TW": "開源的音訊比對與自動母帶（依參考曲調整）"
+   },
+   "tasks": [
+    "music.mastering"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "GPL-3.0",
+    "name": "GPL-3.0",
+    "class": "copyleft",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 2747,
+    "last_push": "2026-10-07",
+    "created_at": "2018-09-28",
+    "latest_release": "2.0.6",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "GPL-3.0",
+    "description": "🎚️ Open Source Audio Matching and Mastering"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2022-04-29) — reference-based audio matching & mastering"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/sergree/matchering",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2022-04-29) — reference-based audio matching & mastering"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/sergree/matchering"
+  },
+  {
+   "id": "mido",
+   "name": "mido",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/mido/mido",
+    "homepage": "https://mido.readthedocs.io"
+   },
+   "summary": {
+    "en": "MIDI Objects for Python",
+    "zh-TW": "Python 的 MIDI 物件函式庫"
+   },
+   "tasks": [
+    "music.midi-io"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1662,
+    "last_push": "2026-11-09",
+    "created_at": "2013-06-23",
+    "latest_release": "1.3.3",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "MIDI Objects for Python"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2020-06-11) — MIDI objects for Python (mido)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/mido/mido",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2020-06-11) — MIDI objects for Python (mido)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/mido/mido"
+  },
+  {
+   "id": "python-midi",
+   "name": "python-midi",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/vishnubob/python-midi"
+   },
+   "summary": {
+    "en": "Python MIDI library",
+    "zh-TW": "Python MIDI 函式庫"
+   },
+   "tasks": [
+    "music.midi-io"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1556,
+    "last_push": "2026-03-08",
+    "created_at": "2011-04-20",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Python MIDI library"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2020-08-31) — Python MIDI library"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/vishnubob/python-midi",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2020-08-31) — Python MIDI library"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/vishnubob/python-midi"
+  },
+  {
+   "id": "pretty-midi",
+   "name": "pretty-midi",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/craffel/pretty-midi"
+   },
+   "summary": {
+    "en": "Utility functions for handling MIDI data in a nice/intuitive way.",
+    "zh-TW": "好用的 MIDI 資料處理工具函式（Python）"
+   },
+   "tasks": [
+    "music.midi-io"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1054,
+    "last_push": "2026-11-08",
+    "created_at": "2013-08-01",
+    "latest_release": "0.2.11",
+    "archived": false,
+    "language": "Jupyter Notebook",
+    "license_detected": "MIT",
+    "description": "Utility functions for handling MIDI data in a nice/intuitive way."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2020-09-02) — Python MIDI handling utilities"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/craffel/pretty-midi",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2020-09-02) — Python MIDI handling utilities"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/craffel/pretty-midi"
+  },
+  {
+   "id": "magenta-realtime",
+   "name": "Magenta RealTime",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/magenta/magenta-realtime",
+    "homepage": "https://magenta.withgoogle.com/magenta-realtime-2"
+   },
+   "summary": {
+    "en": "Open-weights live music model for real-time, steerable generation",
+    "zh-TW": "可即時操控的開放權重音樂生成模型"
+   },
+   "tasks": [
+    "music.realtime"
+   ],
+   "stages": [
+    "generate"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "runs_in": [
+    "python"
+   ],
+   "hardware": {
+    "gpu": "required",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "relations": [
+    {
+     "type": "alternative",
+     "target": "audiocraft"
+    }
+   ],
+   "github": {
+    "stars": 1885,
+    "last_push": "2026-10-02",
+    "created_at": "2025-06-12",
+    "latest_release": "v2.0.3",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "Magenta RealTime 2: An Open-Weights Live Music Model"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "author": "maintainer",
+      "date": "2026-11-30"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/magenta/magenta-realtime"
+  },
+  {
+   "id": "dawdreamer",
+   "name": "DawDreamer",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/DBraun/DawDreamer",
+    "homepage": "http://dirt.design/DawDreamer/"
+   },
+   "summary": {
+    "en": "Digital Audio Workstation with Python; VST instruments/effects, parameter automation, FAUST, JAX, Warp Markers, and JUCE processors",
+    "zh-TW": "用 Python 操作的 DAW：載入 VST 樂器與效果、參數自動化、FAUST、JAX，可離線算音"
+   },
+   "tasks": [
+    "music.render"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "GPL-3.0",
+    "name": "GPL-3.0",
+    "class": "copyleft",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1364,
+    "last_push": "2026-11-01",
+    "created_at": "2020-08-03",
+    "latest_release": "v0.9.0",
+    "archived": false,
+    "language": "C++",
+    "license_detected": "GPL-3.0",
+    "description": "Digital Audio Workstation with Python; VST instruments/effects, parameter automation, FAUST, JAX, Warp Markers, and JUCE processors"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2021-12-17) — Python DAW: VST hosting, automation, offline render (agent-scriptable)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/DBraun/DawDreamer",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2021-12-17) — Python DAW: VST hosting, automation, offline render (agent-scriptable)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/DBraun/DawDreamer"
+  },
+  {
+   "id": "soulx-singer",
+   "name": "SoulX-Singer",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/Soul-AILab/SoulX-Singer"
+   },
+   "summary": {
+    "en": "Official inference code for SoulX-Singer: Towards High-Quality Zero-Shot Singing Voice Synthesis",
+    "zh-TW": "SoulX-Singer 官方推論碼：高品質零樣本歌聲合成"
+   },
+   "tasks": [
+    "music.singing"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 1103,
+    "last_push": "2026-05-29",
+    "created_at": "2026-02-06",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "Official inference code for SoulX-Singer: Towards High-Quality Zero-Shot Singing Voice Synthesis"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2026-03-06) — zero-shot singing voice synthesis"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/Soul-AILab/SoulX-Singer",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2026-03-06) — zero-shot singing voice synthesis"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/Soul-AILab/SoulX-Singer"
+  },
+  {
+   "id": "ace-step-1-5",
+   "name": "ACE-Step 1.5",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/ace-step/ACE-Step-1.5",
+    "homepage": "https://acemusic.ai/"
+   },
+   "summary": {
+    "en": "Open music generation foundation model — latest ACE-Step release",
+    "zh-TW": "開源音樂生成基礎模型（ACE-Step 最新版）"
+   },
+   "tasks": [
+    "music.song",
+    "music.text-to-music"
+   ],
+   "stages": [
+    "generate"
+   ],
+   "interfaces": [
+    "web-app",
+    "library"
+   ],
+   "runs_in": [
+    "python"
+   ],
+   "hardware": {
+    "gpu": "required",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false,
+    "agent_docs": [
+     "AGENTS.md"
+    ]
+   },
+   "github": {
+    "stars": 15300,
+    "last_push": "2026-11-08",
+    "created_at": "2025-09-04",
+    "latest_release": "v0.1.8",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "author": "maintainer",
+      "date": "2026-11-30"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/ace-step/ACE-Step-1.5"
+  },
+  {
+   "id": "yue",
+   "name": "YuE",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/multimodal-art-projection/YuE",
+    "homepage": "https://map-yue2.github.io/"
+   },
+   "summary": {
+    "en": "Open full-song generation (lyrics → song with vocals and accompaniment)",
+    "zh-TW": "開源完整歌曲生成（歌詞→含人聲與伴奏的歌）"
+   },
+   "tasks": [
+    "music.song"
+   ],
+   "stages": [
+    "generate"
+   ],
+   "interfaces": [
+    "cli"
+   ],
+   "runs_in": [
+    "python"
+   ],
+   "hardware": {
+    "gpu": "required",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 13793,
+    "last_push": "2026-11-01",
+    "created_at": "2025-01-23",
+    "latest_release": "yue2-v0.1.6",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "YuE2: frontier music generation with symbolic planning, zero-shot covers, and agentic music editing."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "author": "maintainer",
+      "date": "2026-11-30"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/multimodal-art-projection/YuE"
+  },
+  {
+   "id": "ace-step",
+   "name": "ACE-Step (v1)",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/ace-step/ACE-Step",
+    "homepage": "https://ace-step.github.io/"
+   },
+   "summary": {
+    "en": "ACE-Step v1 music generation foundation model",
+    "zh-TW": "ACE-Step v1 音樂生成模型"
+   },
+   "tasks": [
+    "music.song"
+   ],
+   "stages": [
+    "generate"
+   ],
+   "interfaces": [
+    "web-app",
+    "library"
+   ],
+   "runs_in": [
+    "python"
+   ],
+   "hardware": {
+    "gpu": "required",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "relations": [
+    {
+     "type": "superseded-by",
+     "target": "ace-step-1-5"
+    }
+   ],
+   "github": {
+    "stars": 5131,
+    "last_push": "2026-02-15",
+    "created_at": "2025-04-28",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "ACE-Step: A Step Towards Music Generation Foundation Model"
+   },
+   "lifecycle": {
+    "status": "deprecated",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "listed",
+      "to": "watch",
+      "by": "bot:staleness",
+      "reason": "superseded by ace-step-1-5"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "watch",
+      "to": "deprecated",
+      "by": "@romanticamaj",
+      "reason": "superseded by ace-step-1-5",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ],
+    "flags": [
+     "superseded by ace-step-1-5"
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "author": "maintainer",
+      "date": "2026-11-30"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "notes": {
+    "en": "README news 2026-01-28: 'Released ACE-Step v1.5 — our latest and most advanced model'."
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/ace-step/ACE-Step"
+  },
+  {
+   "id": "heartlib",
+   "name": "heartlib",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/HeartMuLa/heartlib",
+    "homepage": "https://heartmula.com"
+   },
+   "summary": {
+    "en": "HeartMuLa Official Repo: The Most Powerful Open-Source Music Generation Model of 2026",
+    "zh-TW": "HeartMuLa 官方 repo：開源音樂生成模型（含人聲歌曲）"
+   },
+   "tasks": [
+    "music.song"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 3828,
+    "last_push": "2026-11-19",
+    "created_at": "2026-01-15",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "HeartMuLa Official Repo: The Most Powerful Open-Source Music Generation Model of 2026"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:music-generation stars:>=300 pushed:>=2026-06-03"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:music-generation+stars:>=300+pushed:>=2026-06-03&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-11-30",
+      "evidence": "GitHub search: topic:music-generation stars:>=300 pushed:>=2026-06-03 · matched: music, song, audio"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/HeartMuLa/heartlib"
+  },
+  {
+   "id": "yue2-studio",
+   "name": "YuE2-Studio",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/timoncool/YuE2-Studio",
+    "homepage": "https://timoncool.github.io/YuE2-Studio/"
+   },
+   "summary": {
+    "en": "Local AI song generator with an editable score — YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Windows app, no Python, installer with auto-update.",
+    "zh-TW": "本機 AI 歌曲生成器，附可編輯樂譜：在自己的 GPU 跑 YuE2，生成含人聲完整歌曲、樂譜與翻唱，Windows 原生 app"
+   },
+   "tasks": [
+    "music.song"
+   ],
+   "interfaces": [
+    "desktop-app"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 2643,
+    "last_push": "2026-11-29",
+    "created_at": "2026-09-22",
+    "latest_release": "v5.0.0",
+    "archived": false,
+    "language": "Rust",
+    "license_detected": "MIT",
+    "description": "Local AI song generator with an editable score — YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Windows app, no Python, installer with auto-update."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "GitHub search: topic:music-generation stars:>=300 pushed:>=2026-06-03"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/search?q=topic:music-generation+stars:>=300+pushed:>=2026-06-03&type=repositories",
+      "author": "bot:discover",
+      "date": "2026-11-30",
+      "evidence": "GitHub search: topic:music-generation stars:>=300 pushed:>=2026-06-03 · matched: music, song, vocal"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/timoncool/YuE2-Studio"
+  },
+  {
+   "id": "diffrhythm",
+   "name": "DiffRhythm",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/ASLP-lab/DiffRhythm"
+   },
+   "summary": {
+    "en": "Fast end-to-end full-length song generation with latent diffusion",
+    "zh-TW": "以潛在擴散快速生成完整歌曲"
+   },
+   "tasks": [
+    "music.song"
+   ],
+   "stages": [
+    "generate"
+   ],
+   "interfaces": [
+    "cli"
+   ],
+   "runs_in": [
+    "python"
+   ],
+   "hardware": {
+    "gpu": "required",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 2375,
+    "last_push": "2025-11-27",
+    "created_at": "2025-02-23",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "Di♪♪Rhythm: Blazingly Fast and Embarrassingly Simple End-to-End Full-Length Song Generation with Latent Diffusion"
+   },
+   "lifecycle": {
+    "status": "watch",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "listed",
+      "to": "watch",
+      "by": "bot:staleness",
+      "reason": "no push for 368 days"
+     }
+    ],
+    "flags": [
+     "no push for 368 days"
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "author": "maintainer",
+      "date": "2026-11-30"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "stale",
+   "agent_score": 2,
+   "url": "https://github.com/ASLP-lab/DiffRhythm"
+  },
+  {
+   "id": "claude-ai-music-skills",
+   "name": "claude-ai-music-skills",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+    "homepage": "https://www.bitwizemusic.com"
+   },
+   "summary": {
+    "en": "Human + AI music production workflow for Suno - skills, templates, and tools",
+    "zh-TW": "搭配 Suno 的人機協作音樂製作流程：skill、範本與工具（Suno 為付費服務）"
+   },
+   "tasks": [
+    "music.song"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "CC0-1.0",
+    "name": "CC0-1.0",
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 723,
+    "last_push": "2026-11-26",
+    "created_at": "2026-01-14",
+    "latest_release": "v0.105.1",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "CC0-1.0",
+    "description": "Human + AI music production workflow for Suno - skills, templates, and tools"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2026-03-04) — Suno music-production skills/templates (Suno is a paid service)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2026-03-04) — Suno music-production skills/templates (Suno is a paid service)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/bitwize-music-studio/claude-ai-music-skills"
+  },
+  {
+   "id": "songgeneration-studio",
+   "name": "SongGeneration-Studio",
+   "kind": "app",
+   "source": {
+    "repo": "https://github.com/BazedFrog/SongGeneration-Studio"
+   },
+   "summary": {
+    "en": "Clean, polished interface for Tencent’s SongGeneration. Create songs from text prompts or reference audio, with batch processing and smart model selection. Minimum Requirement: 10GB of VRAM",
+    "zh-TW": "騰訊 SongGeneration 的整潔操作介面：用文字或參考音訊生成歌曲，支援批次處理"
+   },
+   "tasks": [
+    "music.song"
+   ],
+   "interfaces": [
+    "desktop-app"
+   ],
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 615,
+    "last_push": "2026-01-25",
+    "created_at": "2025-12-02",
+    "latest_release": null,
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "none",
+    "description": "Clean, polished interface for Tencent’s SongGeneration. Create songs from text prompts or reference audio, with batch processing and smart model selection. Minimum Requirement: 10GB of VRAM"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2026-05-14) — GUI for Tencent SongGeneration (text/reference → song)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/BazedFrog/SongGeneration-Studio",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2026-05-14) — GUI for Tencent SongGeneration (text/reference → song)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/BazedFrog/SongGeneration-Studio"
+  },
+  {
+   "id": "suno-toolkits",
+   "name": "suno-toolkits",
+   "kind": "plugin",
+   "source": {
+    "repo": "https://github.com/romanticamaj/suno-toolkits"
+   },
+   "summary": {
+    "en": "Claude Code plugin to automate Suno AI — batch-submit prompts and download lossless WAV + full metadata, via Claude in Chrome",
+    "zh-TW": "自動化 Suno 的 Claude Code 外掛：批次送出提示、下載無損 WAV 與完整中繼資料（透過 Claude in Chrome）"
+   },
+   "tasks": [
+    "music.song"
+   ],
+   "interfaces": [
+    "plugin"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 3,
+    "last_push": "2026-11-27",
+    "created_at": "2026-05-20",
+    "latest_release": null,
+    "archived": false,
+    "language": "JavaScript",
+    "license_detected": "MIT",
+    "description": "Claude Code plugin to automate Suno AI — batch-submit prompts and download lossless WAV + full metadata, via Claude in Chrome"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:discover",
+      "reason": "Gary's own repo — included with maintainer tag (review Q4, t11u)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/romanticamaj/suno-toolkits",
+      "author": "maintainer",
+      "date": "2026-11-30",
+      "evidence": "Gary's own repo — included with maintainer tag (review Q4, t11u)"
+     }
+    ],
+    "verified_on": "2026-11-30",
+    "editorial": {
+     "note": "Made by the list maintainer, Gary Hsieh (@romanticamaj). 由清單維護者 Gary Hsieh 製作。"
+    }
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 0,
+   "url": "https://github.com/romanticamaj/suno-toolkits"
+  },
+  {
+   "id": "audiocraft",
+   "name": "AudioCraft (MusicGen / AudioGen)",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/facebookresearch/audiocraft"
+   },
+   "summary": {
+    "en": "Meta's library for audio generation research: MusicGen (text→music), AudioGen (text→sound)",
+    "zh-TW": "Meta 的音訊生成研究庫：MusicGen（文字生音樂）、AudioGen（文字生音效）"
+   },
+   "tasks": [
+    "music.text-to-music",
+    "audio.sfx",
+    "music.toolkit"
+   ],
+   "stages": [
+    "generate"
+   ],
+   "interfaces": [
+    "library",
+    "web-app"
+   ],
+   "runs_in": [
+    "python"
+   ],
+   "hardware": {
+    "gpu": "required",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "install": "pip install -U audiocraft",
+   "github": {
+    "stars": 23986,
+    "last_push": "2026-03-03",
+    "created_at": "2023-06-08",
+    "latest_release": null,
+    "archived": false,
+    "language": "Jupyter Notebook",
+    "license_detected": "MIT",
+    "description": "Audiocraft is a library for audio processing and generation with deep learning. It features the state-of-the-art EnCodec audio compressor / tokenizer, along with MusicGen, a simple and controllable music generation LM with textual and melodic conditioning."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "author": "maintainer",
+      "date": "2026-11-30"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "notes": {
+    "en": "Model weights carry their own (non-commercial for MusicGen per Meta docs — not re-verified here) licence; code is MIT."
+   },
+   "home_domain": "music",
+   "domains": [
+    "music",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/facebookresearch/audiocraft"
+  },
+  {
+   "id": "stable-audio-tools",
+   "name": "stable-audio-tools",
+   "kind": "library",
+   "source": {
+    "repo": "https://github.com/Stability-AI/stable-audio-tools"
+   },
+   "summary": {
+    "en": "Training and inference code for Stability's conditional audio diffusion models",
+    "zh-TW": "Stability AI 音訊擴散模型的訓練與推論程式"
+   },
+   "tasks": [
+    "music.text-to-music",
+    "audio.sfx",
+    "music.toolkit"
+   ],
+   "stages": [
+    "generate"
+   ],
+   "interfaces": [
+    "library",
+    "web-app"
+   ],
+   "runs_in": [
+    "python"
+   ],
+   "hardware": {
+    "gpu": "required",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 3924,
+    "last_push": "2026-11-01",
+    "created_at": "2023-05-23",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Generative models for conditional audio generation"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "author": "maintainer",
+      "date": "2026-11-30"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/Stability-AI/stable-audio-tools"
+  },
+  {
+   "id": "unified-audio",
+   "name": "unified-audio",
+   "kind": "framework",
+   "source": {
+    "repo": "https://github.com/alibaba/unified-audio"
+   },
+   "summary": {
+    "en": "An Open-Source Project to Unify Audio Processing and Generation",
+    "zh-TW": "統一音訊處理與生成的開源專案（阿里巴巴）"
+   },
+   "tasks": [
+    "music.toolkit"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 553,
+    "last_push": "2026-07-07",
+    "created_at": "2025-10-21",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "An Open-Source Project to Unify Audio Processing and Generation"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2026-07-01) — unified audio processing + generation project (Alibaba)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/alibaba/unified-audio",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2026-07-01) — unified audio processing + generation project (Alibaba)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/alibaba/unified-audio"
+  },
+  {
+   "id": "audio-omni",
+   "name": "Audio-Omni",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/ZeyueT/Audio-Omni"
+   },
+   "summary": {
+    "en": "[SIGGRAPH 2026] Repository of Audio-Omni",
+    "zh-TW": "Audio-Omni（SIGGRAPH 2026）：統一的音訊生成與編輯模型"
+   },
+   "tasks": [
+    "music.toolkit"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": null,
+    "name": null,
+    "class": "unknown",
+    "commercial_use": "unknown"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 416,
+    "last_push": "2026-06-10",
+    "created_at": "2026-03-24",
+    "latest_release": null,
+    "archived": false,
+    "language": "Python",
+    "license_detected": "NOASSERTION",
+    "description": "[SIGGRAPH 2026] Repository of Audio-Omni"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "candidate",
+      "by": "bot:starred-triage",
+      "reason": "Gary starred on GitHub (romanticamaj, 2026-06-16) — Audio-Omni unified audio generation/editing (SIGGRAPH 2026)"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "candidate",
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "approved in review",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ],
+    "flags": [
+     "zh-TW summary unverified (thin upstream description)"
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/ZeyueT/Audio-Omni",
+      "author": "gary-starred",
+      "date": "2026-11-30",
+      "evidence": "Gary starred on GitHub (romanticamaj, 2026-06-16) — Audio-Omni unified audio generation/editing (SIGGRAPH 2026)"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 1,
+   "url": "https://github.com/ZeyueT/Audio-Omni"
+  },
+  {
+   "id": "basic-pitch",
+   "name": "Basic Pitch",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/spotify/basic-pitch",
+    "homepage": "https://basicpitch.io"
+   },
+   "summary": {
+    "en": "Lightweight audio-to-MIDI converter with pitch-bend detection (Spotify)",
+    "zh-TW": "Spotify 的輕量音訊轉 MIDI（含滑音偵測）"
+   },
+   "tasks": [
+    "music.transcription"
+   ],
+   "stages": [
+    "transcribe"
+   ],
+   "interfaces": [
+    "cli",
+    "library"
+   ],
+   "runs_in": [
+    "python",
+    "browser"
+   ],
+   "hardware": {
+    "gpu": "none",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "install": "pip install basic-pitch",
+   "usage": [
+    {
+     "interface": "cli",
+     "cmd": "basic-pitch out/ song.wav"
+    }
+   ],
+   "github": {
+    "stars": 6142,
+    "last_push": "2025-11-13",
+    "created_at": "2022-05-03",
+    "latest_release": "v0.4.0",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "A lightweight yet powerful audio-to-MIDI converter with pitch bend detection"
+   },
+   "lifecycle": {
+    "status": "watch",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "listed",
+      "to": "watch",
+      "by": "bot:staleness",
+      "reason": "no push for 382 days"
+     }
+    ],
+    "flags": [
+     "no push for 382 days"
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "author": "maintainer",
+      "date": "2026-11-30"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "stale",
+   "agent_score": 2,
+   "url": "https://github.com/spotify/basic-pitch"
+  },
+  {
+   "id": "bark",
+   "name": "Bark",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/suno-ai/bark"
+   },
+   "summary": {
+    "en": "Transformer text-to-audio: speech, music, sound effects",
+    "zh-TW": "Transformer 文字生音訊：語音、音樂、音效"
+   },
+   "tasks": [
+    "voice.tts",
+    "audio.sfx"
+   ],
+   "stages": [
+    "synthesize"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "runs_in": [
+    "python"
+   ],
+   "hardware": {
+    "gpu": "optional",
+    "min_vram_gb": null
+   },
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 39421,
+    "last_push": "2024-08-19",
+    "created_at": "2023-04-07",
+    "latest_release": null,
+    "archived": false,
+    "language": "Jupyter Notebook",
+    "license_detected": "MIT",
+    "description": "🔊 Text-Prompted Generative Audio Model"
+   },
+   "lifecycle": {
+    "status": "deprecated",
+    "since": "2026-11-30",
+    "history": [
+     {
+      "date": "2026-11-30",
+      "from": null,
+      "to": "listed",
+      "by": "maintainer",
+      "reason": "seed set"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "listed",
+      "to": "watch",
+      "by": "bot:staleness",
+      "reason": "no push for 833 days"
+     },
+     {
+      "date": "2026-11-30",
+      "from": "watch",
+      "to": "deprecated",
+      "by": "@romanticamaj",
+      "reason": "no push for 833 days",
+      "ref": "review-all.md (Gary t11u, 2026-11-30)"
+     }
+    ],
+    "flags": [
+     "no push for 833 days"
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "author": "maintainer",
+      "date": "2026-11-30"
+     }
+    ],
+    "verified_on": "2026-11-30"
+   },
+   "notes": {
+    "en": "Last push 2024-08 — included to exercise the watch/deprecation lifecycle."
+   },
+   "home_domain": "voice",
+   "domains": [
+    "voice",
+    "video",
+    "music"
+   ],
+   "health": "stale",
+   "agent_score": 1,
+   "url": "https://github.com/suno-ai/bark"
+  }
+ ]
+}
