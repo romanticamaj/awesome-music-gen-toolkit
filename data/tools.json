@@ -1,7 +1,7 @@
 {
  "schema": "awesome-hub/tool@v3",
  "domain": "music",
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "tools": [
   {
    "id": "demucs",
@@ -2057,6 +2057,358 @@
    "health": "stale",
    "agent_score": 2,
    "url": "https://github.com/spotify/basic-pitch"
+  },
+  {
+   "id": "ace-music-v1-flash",
+   "name": "ACE Music V1 Flash",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+    "homepage": "https://acemusic.ai"
+   },
+   "summary": {
+    "en": "Open-weight text-to-song model generating up to 10-minute 48 kHz stereo tracks in 30 languages (including Chinese); streams faster than real time on an 8 GB laptop GPU.",
+    "zh-TW": "開放權重 text-to-song 模型：可生成最長 10 分鐘 48kHz 立體聲歌曲、支援 30 種語言含中文，8GB 筆電顯卡即可邊生成邊播"
+   },
+   "tasks": [
+    "music.song"
+   ],
+   "interfaces": [
+    "library",
+    "cli"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 3744,
+    "last_push": "2026-12-17",
+    "created_at": "2026-12-11",
+    "latest_release": "v0.3.1",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-12 tool-scout, 2026-12-15 ai-infra); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+  },
+  {
+   "id": "music-skill",
+   "name": "music-skill",
+   "kind": "agent-skill",
+   "source": {
+    "repo": "https://github.com/owoevan-dev/music-skill"
+   },
+   "summary": {
+    "en": "Agent Skill that composes original instrumental music as editable notes instead of generating raw audio, checking the score and rendering with free sampled instruments.",
+    "zh-TW": "「用寫譜取代直接生音訊」的 Agent Skill：讓 agent 自己寫每個音符，由 skill 檢查譜面並用免費取樣音色演奏混音"
+   },
+   "tasks": [
+    "music.symbolic"
+   ],
+   "interfaces": [
+    "agent-skill"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": true,
+    "mcp": false
+   },
+   "github": {
+    "stars": 471,
+    "last_push": "2026-12-16",
+    "created_at": "2026-11-02",
+    "latest_release": "v0.16.1",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "An Agent Skill that writes original instrumental music as editable notes, then performs, mixes and masters it on free sampled instruments (CC0 or free for any use) and synthesizers. MIDI, stems and game loops; no audio-generation model."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/owoevan-dev/music-skill",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-14 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/owoevan-dev/music-skill"
+  },
+  {
+   "id": "audio-studio-mcp",
+   "name": "audio-studio-mcp",
+   "kind": "mcp-server",
+   "source": {
+    "repo": "https://github.com/kanaworksai-hue/audio-studio-mcp",
+    "homepage": "https://kanaworksai-hue.github.io/audio-studio-mcp/"
+   },
+   "summary": {
+    "en": "Local AI sound studio MCP server for Claude Code and any MCP client: generate vocal songs, BGM, and sound effects from natural language.",
+    "zh-TW": "給 Claude Code 與任何 MCP client 的本機 AI 聲音工作室：用自然語言生成含人聲歌曲、BGM 與音效"
+   },
+   "tasks": [
+    "music.song",
+    "audio.sfx"
+   ],
+   "interfaces": [
+    "mcp"
+   ],
+   "license": {
+    "spdx": "MIT",
+    "name": "MIT",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": true
+   },
+   "github": {
+    "stars": 754,
+    "last_push": "2026-12-11",
+    "created_at": "2026-10-18",
+    "latest_release": "v1.3.1",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "MIT",
+    "description": "Local AI songs with vocals, BGM and sound effects for Claude Code and any MCP client. YuE2 sings your lyrics; Stable Audio 3 makes BGM and SFX. Runs on Apple Silicon Macs and Windows NVIDIA GPUs. No cloud, no API key."
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/kanaworksai-hue/audio-studio-mcp",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-10-19 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music",
+    "video"
+   ],
+   "health": "active",
+   "agent_score": 3,
+   "url": "https://github.com/kanaworksai-hue/audio-studio-mcp"
+  },
+  {
+   "id": "dettato",
+   "name": "Dettato",
+   "kind": "model",
+   "source": {
+    "repo": "https://github.com/kobimusic/dettato",
+    "homepage": "https://huggingface.co/collections/kobimusic/dettato"
+   },
+   "summary": {
+    "en": "Compact 20M-parameter multi-instrument audio-to-MIDI transcription model.",
+    "zh-TW": "僅 20M 參數的多樂器 audio-to-MIDI 採譜／轉錄模型"
+   },
+   "tasks": [
+    "music.transcription"
+   ],
+   "interfaces": [
+    "library",
+    "cli"
+   ],
+   "license": {
+    "spdx": "Apache-2.0",
+    "name": "Apache-2.0",
+    "class": "permissive",
+    "commercial_use": "yes"
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "github": {
+    "stars": 460,
+    "last_push": "2026-11-28",
+    "created_at": "2026-11-16",
+    "latest_release": "v2.0.1",
+    "archived": false,
+    "language": "Python",
+    "license_detected": "Apache-2.0",
+    "description": "SOTA multi-instrument audio-to-MIDI transcriber"
+   },
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://github.com/kobimusic/dettato",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-11-21 tool-scout); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "active",
+   "agent_score": 2,
+   "url": "https://github.com/kobimusic/dettato"
+  },
+  {
+   "id": "magenta-realtime-3",
+   "name": "Magenta RealTime 3",
+   "kind": "model",
+   "source": {
+    "huggingface": "https://huggingface.co/google/magenta-realtime-3"
+   },
+   "summary": {
+    "en": "Google DeepMind 2.3B open-weight real-time accompaniment model: listens to live playing or singing and generates synchronized bass and drums in 40 ms frames.",
+    "zh-TW": "Google DeepMind 2.3B 開放權重即時伴奏模型：聽你現場彈唱、每 40ms 即時跟著產出 bass 與鼓組"
+   },
+   "tasks": [
+    "music.realtime"
+   ],
+   "interfaces": [
+    "library"
+   ],
+   "license": {
+    "spdx": "CC-BY-4.0",
+    "name": "CC-BY-4.0",
+    "class": "permissive",
+    "commercial_use": "yes",
+    "note": "From Hugging Face model card metadata."
+   },
+   "agent": {
+    "skills": false,
+    "mcp": false
+   },
+   "relations": [
+    {
+     "type": "derived-from",
+     "target": "magenta-realtime"
+    }
+   ],
+   "lifecycle": {
+    "status": "listed",
+    "since": "2026-12-18",
+    "history": [
+     {
+      "date": "2026-12-18",
+      "from": null,
+      "to": "listed",
+      "by": "@romanticamaj",
+      "reason": "Sub 2-month radar Top Pick; Gary approved (t24u)"
+     }
+    ]
+   },
+   "curation": {
+    "sources": [
+     {
+      "url": "https://huggingface.co/google/magenta-realtime-3",
+      "author": "@romanticamaj",
+      "date": "2026-12-18",
+      "evidence": "Sub radar (2026-12-10 ai-infra); Gary approved batch add (t24u)."
+     }
+    ],
+    "verified_on": "2026-12-18"
+   },
+   "notes": {
+    "en": "Hugging Face model (652 likes, 22.7k downloads, created 2026-12-07 per HF API)."
+   },
+   "home_domain": "music",
+   "domains": [
+    "music"
+   ],
+   "health": "n/a",
+   "agent_score": 1,
+   "url": "https://huggingface.co/google/magenta-realtime-3"
   },
   {
    "id": "bark",

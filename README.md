@@ -4,7 +4,7 @@
 
 **Open-source tools to generate, separate and transcribe music.**
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-24-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--11--30-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) ![tools](https://img.shields.io/badge/tools-29-blue) ![license](https://img.shields.io/badge/data-CC0--1.0-lightgrey) ![updated](https://img.shields.io/badge/updated-2026--12--07-green) [![awesome-hub-gh](https://img.shields.io/badge/family-awesome--hub--gh-purple)](https://github.com/romanticamaj/awesome-hub-gh)
 
 [繁體中文](README.zh-TW.md)
 
@@ -29,7 +29,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 <a id="want"></a>
 ## I want to…
 
-- **Music** — [Text / prompt to music](#task-music-text-to-music) (3) · [Full songs with vocals (lyrics → song)](#task-music-song) (8) · [Singing voice synthesis](#task-music-singing) (1) · [Real-time / interactive generation](#task-music-realtime) (1) · [Audio → MIDI transcription](#task-music-transcription) (1) · [Training / research toolkits](#task-music-toolkit) (4) · [Mixing / mastering](#task-music-mastering) (1) · [Programmatic DAW / offline render](#task-music-render) (1) · [MIDI file & realtime I/O](#task-music-midi-io) (3)
+- **Music** — [Text / prompt to music](#task-music-text-to-music) (3) · [Full songs with vocals (lyrics → song)](#task-music-song) (10) · [Singing voice synthesis](#task-music-singing) (1) · [Real-time / interactive generation](#task-music-realtime) (2) · [Symbolic / MIDI generation](#task-music-symbolic) (1) · [Audio → MIDI transcription](#task-music-transcription) (2) · [Training / research toolkits](#task-music-toolkit) (4) · [Mixing / mastering](#task-music-mastering) (1) · [Programmatic DAW / offline render](#task-music-render) (1) · [MIDI file & realtime I/O](#task-music-midi-io) (3)
 - **Meta** — [Other curated lists](#task-meta-collection) (1)
 
 <a id="by-task"></a>
@@ -55,8 +55,10 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | [ACE-Step 1.5](https://github.com/ace-step/ACE-Step-1.5) 🏠 | model | 15.3k | 🟢 | 📚 | Open music generation foundation model — latest ACE-Step release |
 | [YuE](https://github.com/multimodal-art-projection/YuE) 🏠 | model | 13.8k | 🟢 | 🤖⌨️ | Open full-song generation (lyrics → song with vocals and accompaniment) |
 | [heartlib](https://github.com/HeartMuLa/heartlib) | model | 3.8k | 🟢 | 📚 | HeartMuLa Official Repo: The Most Powerful Open-Source Music Generation Model of 2026 |
+| [ACE Music V1 Flash](https://github.com/ACE-Music/ACE-Music-V1-Flash) | model | 3.7k | 🟢 | ⌨️📚 | Open-weight text-to-song model generating up to 10-minute 48 kHz stereo tracks in 30 languages (including Chinese); streams faster than real time on an 8 GB laptop GPU. |
 | [YuE2-Studio](https://github.com/timoncool/YuE2-Studio) | app | 2.6k | 🟢 | — | Local AI song generator with an editable score — YuE2 on your GPU: full songs with vocals, sheet music, covers, exact replay. Native Windows app, no Python, installer with auto-update. |
 | [DiffRhythm](https://github.com/ASLP-lab/DiffRhythm) 🏠 👀 | model | 2.4k | 🟢 | ⌨️ | Fast end-to-end full-length song generation with latent diffusion |
+| [audio-studio-mcp](https://github.com/kanaworksai-hue/audio-studio-mcp) | MCP | 754 | 🟢 | 🔌 | Local AI sound studio MCP server for Claude Code and any MCP client: generate vocal songs, BGM, and sound effects from natural language. |
 | [claude-ai-music-skills](https://github.com/bitwize-music-studio/claude-ai-music-skills) | skill | 723 | ⚪ | 🤖 | Human + AI music production workflow for Suno - skills, templates, and tools |
 | [SongGeneration-Studio](https://github.com/BazedFrog/SongGeneration-Studio) | app | 615 | ⚪ | — | Clean, polished interface for Tencent’s SongGeneration. Create songs from text prompts or reference audio, with batch processing and smart model selection. Minimum Requirement: 10GB of VRAM |
 | [suno-toolkits](https://github.com/romanticamaj/suno-toolkits) 🏠 | plugin | 3 | 🟢 | — | Claude Code plugin to automate Suno AI — batch-submit prompts and download lossless WAV + full metadata, via Claude in Chrome |
@@ -74,6 +76,14 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
 | [Magenta RealTime](https://github.com/magenta/magenta-realtime) 🏠 | model | 1.9k | 🟢 | 📚 | Open-weights live music model for real-time, steerable generation |
+| [Magenta RealTime 3](https://huggingface.co/google/magenta-realtime-3) | model | 🤗 | 🟢 | 📚 | Google DeepMind 2.3B open-weight real-time accompaniment model: listens to live playing or singing and generates synchronized bass and drums in 40 ms frames. |
+
+<a id="task-music-symbolic"></a>
+#### Symbolic / MIDI generation
+
+| Tool | Kind | ⭐ | License | Agent | What it does |
+|---|---|--:|:-:|:-:|---|
+| [music-skill](https://github.com/owoevan-dev/music-skill) | skill | 471 | 🟢 | 🤖 | Agent Skill that composes original instrumental music as editable notes instead of generating raw audio, checking the score and rendering with free sampled instruments. |
 
 <a id="task-music-transcription"></a>
 #### Audio → MIDI transcription
@@ -81,6 +91,7 @@ A **task-indexed, machine-readable** map of open-source tools. Every entry is ve
 | Tool | Kind | ⭐ | License | Agent | What it does |
 |---|---|--:|:-:|:-:|---|
 | [Basic Pitch](https://github.com/spotify/basic-pitch) 🏠 👀 | model | 6.1k | 🟢 | ⌨️📚 | Lightweight audio-to-MIDI converter with pitch-bend detection (Spotify) |
+| [Dettato](https://github.com/kobimusic/dettato) | model | 460 | 🟢 | ⌨️📚 | Compact 20M-parameter multi-instrument audio-to-MIDI transcription model. |
 
 <a id="task-music-toolkit"></a>
 #### Training / research toolkits
@@ -173,4 +184,4 @@ New tool? Open a [**New tool** issue](https://github.com/romanticamaj/awesome-hu
 
 List data and text: [CC0-1.0](LICENSE). Each listed project has its own license — check before use.
 
-<sub>Generated by `scripts/generate.py` from `data/` on 2026-11-30. Do not edit by hand.</sub>
+<sub>Generated by `scripts/generate.py` from `data/` on 2026-12-07. Do not edit by hand.</sub>
